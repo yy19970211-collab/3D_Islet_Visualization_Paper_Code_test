@@ -1,0 +1,4 @@
+dataset,n_recorded_delta_cells,n_manual_qc_excluded,n_after_manual_qc,n_peak_dropped,n_final_paired
+100 nM GCG,231,25,206,3,203
+100 nM CYN,146,15,131,2,129
+1 uM GCG,290,0,290,4,286

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and the archived code/data release when using this package."
+title: "Spatial organization of endocrine cells contributes to the pattern of collective calcium activity in pancreatic islets"
+type: software
+version: "1.2.0"
+date-released: "2026-12-31"
+license: MIT
+authors:
+  - family-names: Yu
+    given-names: Yi
+    affiliation: "Center for Quantitative Biology, Peking University; College of Life Sciences, Peking University"
+  - family-names: Li
+    given-names: Yanjun
+    affiliation: "College of Future Technology, Peking University; Institute for Advanced Study in Physics, Zhejiang University"
+  - family-names: Xie
+    given-names: Beichen
+    affiliation: "College of Future Technology, Peking University"
+  - family-names: Han
+    given-names: Zhirun
+    affiliation: "College of Life Sciences, Peking University"
+  - family-names: Li
+    given-names: Peizhao
+    affiliation: "Center for Quantitative Biology, Peking University"
+  - family-names: Yang
+    given-names: Xiaojing
+    affiliation: "Center for Quantitative Biology, Peking University; College of Life Sciences, Peking University"
+  - family-names: Ren
+    given-names: Huixia
+    affiliation: "Chinese Institutes for Medical Research (CIMR), Capital Medical University, Beijing"
+  - family-names: Liang
+    given-names: Ye
+    affiliation: "Changping Laboratory, Beijing"
+  - family-names: Chen
+    given-names: Liangyi
+    affiliation: "College of Life Sciences, Peking University; College of Future Technology, Peking University"
+  - family-names: Tang
+    given-names: Chao
+    affiliation: "Center for Quantitative Biology, Peking University; College of Life Sciences, Peking University; Center for Interdisciplinary Studies, School of Science, Westlake University"

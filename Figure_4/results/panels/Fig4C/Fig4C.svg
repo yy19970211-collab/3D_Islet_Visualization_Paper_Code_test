@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="352.8pt" height="360pt" viewBox="0 0 352.8 360" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-31T03:37:19.861211</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 360 
+L 352.8 360 
+L 352.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 72.324 275.4 
+L 340.452 275.4 
+L 340.452 59.4 
+L 72.324 59.4 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m58e6c559af" d="M 0 0 
+L 0 4.5 
+" style="stroke: #111111; stroke-width: 1.2"/>
+      </defs>
+      <g>
+       <use xlink:href="#m58e6c559af" x="147.588" y="275.4" style="fill: #111111; stroke: #111111; stroke-width: 1.2"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'Arial'; text-anchor: middle; fill: #111111" x="147.588" y="293.636328" transform="rotate(-0 147.588 293.636328)">10mM glucose</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m58e6c559af" x="265.188" y="275.4" style="fill: #111111; stroke: #111111; stroke-width: 1.2"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'Arial'; fill: #111111" transform="translate(226.173 294.535742)">10mM glucose</text>
+      <text style="font-size: 12px; font-family: 'Arial'; fill: #111111" transform="translate(219.157687 307.596523)">100 nM glucagon</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="mdf1091e183" d="M 0 0 
+L -4.5 0 
+" style="stroke: #111111; stroke-width: 1.2"/>
+      </defs>
+      <g>
+       <use xlink:href="#mdf1091e183" x="72.324" y="275.4" style="fill: #111111; stroke: #111111; stroke-width: 1.2"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'Arial'; text-anchor: end; fill: #111111" x="62.824" y="279.768164" transform="rotate(-0 62.824 279.768164)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mdf1091e183" x="72.324" y="207.9" style="fill: #111111; stroke: #111111; stroke-width: 1.2"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'Arial'; text-anchor: end; fill: #111111" x="62.824" y="212.268164" transform="rotate(-0 62.824 212.268164)">1</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mdf1091e183" x="72.324" y="140.4" style="fill: #111111; stroke: #111111; stroke-width: 1.2"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'Arial'; text-anchor: end; fill: #111111" x="62.824" y="144.768164" transform="rotate(-0 62.824 144.768164)">2</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mdf1091e183" x="72.324" y="72.9" style="fill: #111111; stroke: #111111; stroke-width: 1.2"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'Arial'; text-anchor: end; fill: #111111" x="62.824" y="77.268164" transform="rotate(-0 62.824 77.268164)">3</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12.5px; font-family: 'Arial'; text-anchor: middle; fill: #111111" x="49.520016" y="167.4" transform="rotate(-90 49.520016 167.4)">Median inter-peak interval (min)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 113.484 232.65 
+L 181.692 232.65 
+L 181.692 169.93125 
+L 113.484 169.93125 
+L 113.484 232.65 
+z
+" clip-path="url(#pdb2335ac0a)" style="fill: #b2b2b2; stroke: #000000; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 147.588 232.65 
+L 147.588 248.4 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 147.588 169.93125 
+L 147.588 77.4 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 127.596 248.4 
+L 167.58 248.4 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 127.596 77.4 
+L 167.58 77.4 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 231.084 238.275 
+L 299.292 238.275 
+L 299.292 213.24375 
+L 231.084 213.24375 
+L 231.084 238.275 
+z
+" clip-path="url(#pdb2335ac0a)" style="fill: #2ca02c; stroke: #000000; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 265.188 238.275 
+L 265.188 247.275 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 265.188 213.24375 
+L 265.188 175.8375 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 245.196 247.275 
+L 285.18 247.275 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 245.196 175.8375 
+L 285.18 175.8375 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 113.484 214.0875 
+L 181.692 214.0875 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 2.3"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 231.084 229.275 
+L 299.292 229.275 
+" clip-path="url(#pdb2335ac0a)" style="fill: none; stroke: #000000; stroke-width: 2.3"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 72.324 275.4 
+L 72.324 59.4 
+" style="fill: none; stroke: #1f1f1f; stroke-width: 1.3; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 340.452 275.4 
+L 340.452 59.4 
+" style="fill: none; stroke: #1f1f1f; stroke-width: 1.3; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 72.324 275.4 
+L 340.452 275.4 
+" style="fill: none; stroke: #1f1f1f; stroke-width: 1.3; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 72.324 59.4 
+L 340.452 59.4 
+" style="fill: none; stroke: #1f1f1f; stroke-width: 1.3; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'Arial'; text-anchor: middle; fill: #111111" x="147.588" y="70.592334" transform="rotate(-0 147.588 70.592334)">0.91 min</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: 'Arial'; text-anchor: middle; fill: #111111" x="265.188" y="169.029834" transform="rotate(-0 265.188 169.029834)">0.68 min</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'Arial'; text-anchor: middle; fill: #111111" x="206.388" y="108.405469" transform="rotate(-0 206.388 108.405469)">p &lt; 0.001</text>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 14.5px; font-family: 'Arial'; text-anchor: middle; fill: #111111" x="197.568" y="19.556396" transform="rotate(-0 197.568 19.556396)">Firing period of dispersed δ cell</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: middle; fill: #4d4d4d" x="197.568" y="36.917183" transform="rotate(-0 197.568 36.917183)">100 nM glucagon · n = 203 paired cells</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdb2335ac0a">
+   <rect x="72.324" y="59.4" width="268.128" height="216"/>
+  </clipPath>
+ </defs>
+</svg>

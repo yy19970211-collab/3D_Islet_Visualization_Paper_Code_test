@@ -1,0 +1,2 @@
+islet,n_before,n_after,n_sites_before,n_sites_after,target_site,target_before,target_after,preexisting_nontarget_before,preexisting_nontarget_after,newly_emerged_before,newly_emerged_after,entropy_before,entropy_after,source
+Islet_1_1,101,94,3,5,1,0.8910891089108911,0.0,0.10891089108910892,0.5372340425531915,0.0,0.4627659574468085,0.415621320627491,1.252324372351614,"manual_labels/source/Figure_3/Islet_1_1 counting.nb (weighted tie counts, 1/n per tied site)"

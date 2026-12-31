@@ -1,0 +1,7 @@
+site,role,is_target,before_count,after_count,before_fraction,after_fraction
+1,targeted delta-associated region,True,90.0,0.0,0.8910891089108911,0.0
+2,pre-existing WIS,False,7.0,48.5,0.06930693069306931,0.5159574468085106
+3,pre-existing WIS,False,4.0,2.0,0.039603960396039604,0.02127659574468085
+4,newly emerged WIS,False,0.0,19.5,0.0,0.2074468085106383
+5,newly emerged WIS,False,0.0,17.0,0.0,0.18085106382978725
+6,newly emerged WIS,False,0.0,7.0,0.0,0.07446808510638298

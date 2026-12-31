@@ -1,0 +1,4 @@
+﻿group,weight_type,n_waves,n_single_origin,n_double_origin,n_triple_origin,n_multi_origin,pct_multi_origin,n_weight_lt_1,pct_weight_lt_1,mean_origin_weight
+all_baseline_waves,delta_weight,1572,1288,258,26,284,18.06615776081425,487,30.979643765903308,0.7368532654792197
+delta_associated_waves,delta_weight,1231,973,235,23,258,20.958570268074737,146,11.860276198212835,0.9409694015705389
+fac_associated_waves,fac_weight,600,416,168,16,184,30.666666666666668,181,30.166666666666668,0.8452777777777778

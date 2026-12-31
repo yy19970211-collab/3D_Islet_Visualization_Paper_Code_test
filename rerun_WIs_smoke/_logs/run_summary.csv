@@ -1,0 +1,4 @@
+﻿"Order","Cohort","Subcohort","Islet","ManualName","SourceScript","Status","ExitCode","DurationSeconds","ExpectedOutputs","PresentOutputs","MissingOutputs","OutputDir","LogFile","ErrorFile"
+"1","GCG","GCG_Finalized","Islet_1_1","M1-I1","raw_to_WI/scripts/GCG_Finalized.wls","skipped","0","0","16","16","","rerun_WIs_smoke/GCG/Islet_1_1","rerun_WIs_smoke/_logs/GCG/Islet_1_1.log","rerun_WIs_smoke/_logs/GCG/Islet_1_1.err"
+"2","CYN","CYN_IF","Islet_4_2","M4-I2","raw_to_WI/scripts/CYN_IF.wls","skipped","0","0","16","16","","rerun_WIs_smoke/CYN/Islet_4_2","rerun_WIs_smoke/_logs/CYN/Islet_4_2.log","rerun_WIs_smoke/_logs/CYN/Islet_4_2.err"
+"3","ablation","ablation","Islet_1_1","Islet_1_1","raw_to_WI/scripts/DTG_ablation.wls","skipped","0","0","12","12","","rerun_WIs_smoke/ablation/Islet_1_1","rerun_WIs_smoke/_logs/ablation/Islet_1_1.log","rerun_WIs_smoke/_logs/ablation/Islet_1_1.err"

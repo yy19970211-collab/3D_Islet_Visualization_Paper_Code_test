@@ -1,0 +1,20 @@
+check,passed,detail
+baseline cohort = 40 islets / 14 mice (Batch 1: 23 islets/8 mice; Batch 2: 17 islets/6 mice),True,"n_islets=40, n_mice=14 (batch-mouse pairs)"
+"event counts: 1582 total, 10 round-activation excluded, 1572 classifiable",True,"events=1582, round=10, classifiable=1572"
+sum of per-islet N_waves equals classifiable wave events (1572),True,sum(N_waves)=1572; sum(classifiable events)=1572
+per-islet N_waves equals classifiable event count for all 40 islets,True,mismatches=0
+all baseline events are 10G,True,conditions={'10G': 1582}
+non-round wave events all have at least one origin region,True,empty non-round origin lists=0
+K_active_sites matches number of active (nonzero-weight) regions recomputed from wave events for all 40 islets,True,mismatches=0
+observed_pdom matches max weighted region occupancy recomputed from wave events for all 40 islets,True,max abs diff=0.00e+00
+Fig1D region-count CSV matches K_active_sites distribution in Fig1E_equal_occupancy_null.csv,True,"canonical counts={2: 1, 3: 11, 4: 8, 5: 10, 6: 7, 7: 3}"
+Fig1E per-islet plotting CSV matches Fig1E_equal_occupancy_null.csv (observed and null),True,40 rows; observed/null percentages match to 1e-10
+box-whisker plotting CSV matches panel2 CSV within 2-decimal rounding (<=0.005 percentage points),True,"max diffs: observed=0.00487, null=0.00500"
+Fig1C WIS bar counts match weighted manual labels in manual_labels/source/Figure_1/Figure_1_mannually_labelled.xlsx,True,"label counts={1: 50.0, 2: 14.5, 3: 12.5, 4: 13.0, 5: 18.0, 6: 4.0}; canonical counts={1: 50.0, 2: 14.5, 3: 12.5, 4: 13.0, 5: 18.0, 6: 4.0}"
+Fig1C WIS bar fractions sum to 100% and equal canonical fractions,True,"canonical fractions={1: 44.64, 2: 12.95, 3: 11.16, 4: 11.61, 5: 16.07, 6: 3.57}"
+"Representative 112-wave manual labels: 112 waves, 30 multi-origin waves, max 2 origins",True,"n_labeled=112, single=82, multi=30, max_origins=2"
+Fig1C representative islet is outside the 40-islet baseline cohort (112 waves > max 76; 44.64% not a K=6 baseline dominant occupancy),True,"representative waves=112, baseline max=76; representative dominant=44.64%, K=6 baseline=27.42, 29.17, 37.58, 47.76, 49.06, 50.00, 70.51"
+"wave-window index has 115 windows; 112 are annotated, 3 are unannotated",True,n_windows=115; annotated=112; unannotated=3
+S2 has 40 islet panels (23 Batch 1 + 17 Batch 2) and 185 site rows (180 active + 5 zero-frequency),True,"panels=40, site rows=185, active=180, zero=5"
+S2 per-islet firing frequencies are reproducible from raw wave events (weighted 1/k) for all 40 islets,True,mismatched islets=0
+S2 per-islet frequencies sum to 1.0 and match Fig1E observed_pdom and Fig1D K_active_sites,True,sum_frequency=1 for all 40; dominant == observed_pdom; active sites == K_active_sites; N_waves match

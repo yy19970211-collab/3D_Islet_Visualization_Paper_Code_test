@@ -1,0 +1,27 @@
+==== Islet_1_1 ====
+raw dir: C:\Users\User\Desktop\Paper I - delta cells cluster as islet wave origin\Final_Integration\Submitting_version_1216_Start_from_Raw_Time_Series\raw_data\GCG\Finalized_data\Islet_1_1
+out dir: C:\Users\User\Desktop\Paper I - delta cells cluster as islet wave origin\Final_Integration\Submitting_version_1216_Start_from_Raw_Time_Series\rerun_WIs_smoke\GCG\Islet_1_1
+input cells: 100
+Style[Low glucose stimulated cells: 0.107684, 24, FontFamily -> Arial, GrayLevel[0]]
+  [cell 98] skip export
+  [cell 99] skip export
+  [cell 100] skip export
+exporting to C:\Users\User\Desktop\Paper I - delta cells cluster as islet wave origin\Final_Integration\Submitting_version_1216_Start_from_Raw_Time_Series\rerun_WIs_smoke\GCG\Islet_1_1
+  wrote average_trace.mat
+  wrote average_period.mat
+  wrote average_spectrum.mat
+  wrote FRC_posi.mat
+  wrote LGA_posi.mat
+  wrote FRC_LGA_Stat.mat
+  wrote FRC_Alpha_Stat.mat
+  wrote FRC_Delta_Stat.mat
+  wrote FR_Cell_Parameter.mat
+  wrote Polar Coordinates.mat
+  wrote slow_seg.mat
+  wrote testmean.mat
+  wrote 10G_1_round_rlt.mat
+  wrote 10G_glucagon_rlt.mat
+  wrote 10G_1_round_all_ori.mat
+  wrote 10G_glucagon_all_ori.mat
+DONE Islet_1_1
+OUTPUT CHECK PASSED Islet_1_1 files=16

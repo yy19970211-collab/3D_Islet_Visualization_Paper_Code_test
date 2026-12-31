@@ -1,0 +1,8 @@
+metric,value,note
+annotated_oscillations_total,1568,Row count over the 36 canonical S7 machine rlt files (18 islets x 2 phases); slow and no-wave records are both stored as empty records.
+slow_oscillations_removed,109,"Manual slow-oscillation flags (slowse10G1 / slowse10Gabla); 10G 47, abla 62."
+fast_waves_detected,1373,"Non-empty slow-oscillation-free origin records in 10G_*_rlt.mat: 10G 799, abla 574."
+annotated_oscillations_without_detected_wave,86,Remainder of the 36-rlt row total after slow records and detected fast waves (86); both slow and no-wave records are empty in the archived rlt files.
+manual_scored_waves,1404,18-islet manual scoring notebook: pre 788 (sum of n_before) + post 616 (sum of n_after).
+manual_vs_auto_same_wave_count_pre_islets,1,Number of islets (of 18) where manual n_before equals automated non-empty wave count.
+manual_vs_auto_same_wave_count_post_islets,2,Number of islets (of 18) where manual n_after equals automated non-empty wave count.

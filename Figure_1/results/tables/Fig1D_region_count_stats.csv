@@ -1,0 +1,7 @@
+K_active_sites,n_islets,percent_of_islets,cumulative_n_islets,cumulative_percent
+2,1,2.5,1,2.5
+3,11,27.5,12,30.0
+4,8,20.0,20,50.0
+5,10,25.0,30,75.0
+6,7,17.5,37,92.5
+7,3,7.5,40,100.0

@@ -1,0 +1,3 @@
+drug,batch,n_islets_all,n_mice_all,n_islets_included,n_mice_included,n_excluded,excluded_islets,inclusion_rule,metric_primary
+GCG,Batch 1,23,8,23,8,0,,>=5 classifiable waves in both conditions,1/n delta-associated origin occupancy (weighted)
+CYN,Batch 2,17,6,16,6,1,M4-I2,>=5 classifiable waves in both conditions,1/n delta-associated origin occupancy (weighted)

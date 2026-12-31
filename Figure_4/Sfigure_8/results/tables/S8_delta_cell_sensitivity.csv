@@ -1,0 +1,8 @@
+dataset,set,note,n,median_10G_s,median_drug_s,median_diff_s,median_pct_change,n_shorter,n_longer,wilcoxon_p,paired_t_p
+100 nM GCG,kept_exact,reported analysis set; exact fast component,203,54.5,41.0,-8.0,-18.75,128,69,1.6590948993834636e-07,0.00016916880904163832
+100 nM GCG,all_recorded_delta,all recorded delta cells with analysable 10G and drug periods; exact fast component,227,52.0,39.0,-6.0,-14.473684210526315,141,78,1.5243103387415869e-07,0.00021088475701181285
+100 nM CYN,kept_exact,reported analysis set; exact fast component,129,63.5,60.0,1.5,2.380952380952381,60,69,0.3767702850367912,0.050074826287720225
+100 nM CYN,all_recorded_delta,all recorded delta cells with analysable 10G and drug periods; CYN manual-QC-excluded cells use raw high-pass approximation,142,58.25,54.5,1.0,2.9436501261564336,66,73,0.7184049567956707,0.19731498810653145
+100 nM CYN,kept_approx,kept cells with the same raw high-pass approximation as all_recorded_delta,129,61.5,56.0,1.0,2.127659574468085,62,65,0.7940320236223974,0.18255368318593992
+1 uM GCG,kept_exact,reported analysis set; exact fast component,286,51.5,38.0,-11.0,-22.703842549203372,203,78,3.0985757316445326e-16,6.385090385984476e-11
+1 uM GCG,all_recorded_delta,all recorded delta cells with analysable 10G and drug periods; exact fast component,286,51.5,38.0,-11.0,-22.703842549203372,203,78,3.0985757316445326e-16,6.385090385984476e-11

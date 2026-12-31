@@ -1,0 +1,9 @@
+check,passed,detail
+"S2 has 40 panels (23 Batch 1 + 17 Batch 2), 40 islets, 14 mice and 185 site rows",True,"panels=40, site rows=185, mice=14"
+"S2 site rows split into 180 active sites and 5 zero-frequency sites, with 5 panels showing zero-height bars",True,"active=180, zero=5, islets_with_zero=5"
+per-islet firing frequencies sum to 1.0 for all 40 islets,True,"min=1.000000000000, max=1.000000000000"
+dominant frequency equals Figure 1E observed_pdom for all 40 islets,True,mismatches=0
+number of active S2 sites equals Figure 1D K_active_sites for all 40 islets,True,mismatches=0
+S2 classifiable wave count equals Figure 1D/1E N_waves for all 40 islets,True,mismatches=0
+S2 firing frequencies are reproducible from raw wave events (weighted 1/k) for all 40 islets,True,mismatches=0
+canonical site-level CSV copied verbatim to S2_per_islet_WIS_bars.csv,True,byte-identical copy of manual_labels/derived/FigS1C_WIS_frequencies.csv

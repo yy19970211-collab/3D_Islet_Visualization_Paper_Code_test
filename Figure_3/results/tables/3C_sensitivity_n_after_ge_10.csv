@@ -1,0 +1,2 @@
+analysis,n,before_mean,before_median,after_mean,after_median,mean_change_after_minus_before,ci95_low,ci95_high,paired_t,paired_p,cohen_dz,wilcoxon_p,n_increase,n_decrease,n_tie,two_sided_sign_test_p,note
+target_sensitivity_n_after_ge_10,17,0.5208712503485671,0.5112994350282486,0.0479999721967433,0.0,-0.47287127815182367,-0.6010923666676993,-0.34465018963594807,-7.8180768858428635,7.464196732658642e-07,-1.8961621640900066,1.52587890625e-05,0,17,0,1.52587890625e-05,Sensitivity: excludes Islet_4_1 (n_after=9) from the 18-islet primary set.

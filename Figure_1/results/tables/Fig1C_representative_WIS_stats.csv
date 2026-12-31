@@ -1,0 +1,17 @@
+metric,value,unit,notes
+source_recording,demo recording (3G 10min 10G 1hour 5; 4200-frame stack),text,Independent representative recording; not part of the 40-islet baseline cohort
+n_wave_windows_in_stack,115,waves,page_index.txt lists 115 wave windows in the demo stack
+n_waves_annotated,112,waves,Rows in mannually_labelled.xlsx; denominator of the WIS bar
+n_waves_unannotated,3,waves,Wave windows not present in the 112-wave manual annotation
+n_recurrent_regions,6,regions,Six labeled initiation regions (WIS 1-6)
+n_single_origin_waves,82,waves,Wave assigned to one initiation region
+n_multi_origin_waves,30,waves,Wave assigned to two initiation regions (1/2 weight each)
+multi_origin_wave_percent,26.7857,%,30/112 = 26.79%
+max_origins_per_wave,2,origins,Maximum number of origin regions in a wave
+total_weighted_waves,112.0,waves,Should equal the 112 annotated waves
+dominant_region,1,region,Region 1
+dominant_weighted_wave_count,50.0,waves,50.0 weighted waves (44.6% of 112)
+dominant_occupancy_percent,44.6429,%,Final Figure 1C bar label: 44.6%
+weighted_occupancy_entropy,1.5322,nats,Shannon entropy of the 6-region occupancy distribution
+weighted_occupancy_entropy_normalized,0.8551,fraction of log(6),1.0 = perfectly equal occupancy
+in_40_islet_baseline_cohort,no,text,Representative islet is separate from the 40-islet cohort used in 1D/1E

@@ -1,0 +1,4 @@
+﻿group,plotted_value,annotation,source_note,source_file
+Tdt & IF-SST,0.81,value printed above box,Median across 22 islets = 0.810993 (printed 0.81); sample SD 0.09; recomputed from 3x22 overlap_correlation.xlsx.,Figure_2/Sfigure_3/results/tables/overlap_correlation.xlsx
+Tdt & IF-GCG,0.24,value printed above box,Median across 22 islets = 0.237215 (printed 0.24); sample SD 0.10; recomputed from 3x22 overlap_correlation.xlsx.,Figure_2/Sfigure_3/results/tables/overlap_correlation.xlsx
+IF-SST & IF-GCG,0.32,value printed above box,Median across 22 islets = 0.321619 (printed 0.32); sample SD 0.12; recomputed from 3x22 overlap_correlation.xlsx.,Figure_2/Sfigure_3/results/tables/overlap_correlation.xlsx

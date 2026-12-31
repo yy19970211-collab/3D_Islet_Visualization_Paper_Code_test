@@ -1,0 +1,8 @@
+region,label,weighted_wave_count,fraction_percent,n_waves_annotated,is_total
+1,WIS 1,50.0,44.64,112,False
+2,WIS 2,14.5,12.95,112,False
+3,WIS 3,12.5,11.16,112,False
+4,WIS 4,13.0,11.61,112,False
+5,WIS 5,18.0,16.07,112,False
+6,WIS 6,4.0,3.57,112,False
+Total,Total,112.0,100.0,112,True

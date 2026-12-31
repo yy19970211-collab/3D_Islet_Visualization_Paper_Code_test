@@ -1,0 +1,4 @@
+group,sites,before_count,after_count,before_fraction,after_fraction
+Targeted delta-associated region (site 1),1,90.0,0.0,0.8910891089108911,0.0
+Pre-existing WIS (sites 2-3),2+3,11.0,50.5,0.10891089108910892,0.5372340425531915
+Newly emerged WIS (sites 4-6),4+5+6,0.0,43.5,0.0,0.46276595744680854

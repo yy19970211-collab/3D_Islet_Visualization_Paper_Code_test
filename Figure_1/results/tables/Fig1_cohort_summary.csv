@@ -1,0 +1,4 @@
+batch,arm,n_islets,n_mice,n_events_total,n_round_excluded,n_classifiable_waves,n_active_regions,observed_dominant_median_percent,null_dominant_median_percent,observed_dominant_mean_percent,null_dominant_mean_percent
+Batch 1,GCG,23,8,724,3,721,102,47.8261,32.9338,49.3002,34.5173
+Batch 2,CYN,17,6,858,7,851,78,56.7982,30.4351,58.2416,31.0419
+Total,All (GCG + CYN),40,14,1582,10,1572,180,50.0,30.5342,53.1003,33.0403

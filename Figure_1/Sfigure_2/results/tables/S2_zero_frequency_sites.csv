@@ -1,0 +1,6 @@
+batch,mouse,islet,site,firing_frequency,n_classifiable_waves,note
+Batch 1,2,M2-I3,1,0.0,27,Listed in the S2 site table with firing_frequency = 0; shown as a zero-height bar; not counted in Fig1D K_active_sites (active sites only).
+Batch 2,1,M1-I1,3,0.0,74,Listed in the S2 site table with firing_frequency = 0; shown as a zero-height bar; not counted in Fig1D K_active_sites (active sites only).
+Batch 2,4,M4-I4,7,0.0,69,Listed in the S2 site table with firing_frequency = 0; shown as a zero-height bar; not counted in Fig1D K_active_sites (active sites only).
+Batch 2,5,M5-I2,1,0.0,34,Listed in the S2 site table with firing_frequency = 0; shown as a zero-height bar; not counted in Fig1D K_active_sites (active sites only).
+Batch 2,5,M5-I4,1,0.0,76,Listed in the S2 site table with firing_frequency = 0; shown as a zero-height bar; not counted in Fig1D K_active_sites (active sites only).

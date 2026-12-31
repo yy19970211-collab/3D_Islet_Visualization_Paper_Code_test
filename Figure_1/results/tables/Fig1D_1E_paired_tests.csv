@@ -1,0 +1,4 @@
+test,comparison,n_islets,statistic,df,p_value,alternative,notes
+Paired t-test (two-sided),observed vs equal-occupancy null dominant-region occupancy (%),40,10.00092771344945,39,2.5522294791157252e-12,two-sided,Primary test; final Figure 1E displays P < 0.001. Mean difference 20.06 pp (95% CI 16.00 to 24.12); Cohen's d_z = 1.58.
+"Wilcoxon signed-rank (two-sided, exact)",observed vs equal-occupancy null dominant-region occupancy (%),40,4.0,,1.2732925824820995e-11,two-sided,Sensitivity analysis; no zero differences and no ties. Approximate-method p = 4.838e-08.
+Exact binomial sign test (two-sided),observed > null (islet count),40,39.0,,7.457856554538012e-11,two-sided,39/40 islets observed > null; exception Batch 1 M1-I4; null probability 0.5.

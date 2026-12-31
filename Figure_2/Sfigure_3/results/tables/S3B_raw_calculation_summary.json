@@ -1,0 +1,83 @@
+{
+  "analysis": "S3B signal correlation (ROI-mean intensities)",
+  "panel": "FigS3B",
+  "n_islets": 22,
+  "cohorts": {
+    "CYN": 10,
+    "GCG": 12
+  },
+  "islets_by_cohort": {
+    "CYN": [
+      "Islet_2_1",
+      "Islet_4_1",
+      "Islet_4_2",
+      "Islet_4_3",
+      "Islet_4_4",
+      "Islet_5_1",
+      "Islet_5_4",
+      "Islet_6_1",
+      "Islet_6_3",
+      "Islet_6_4"
+    ],
+    "GCG": [
+      "Islet_1_1",
+      "Islet_1_3",
+      "Islet_4_1",
+      "Islet_4_2",
+      "Islet_4_3",
+      "Islet_4_4",
+      "Islet_5_3",
+      "Islet_5_4",
+      "Islet_6_1",
+      "Islet_7_1",
+      "Islet_7_4",
+      "Islet_8_1"
+    ]
+  },
+  "column_order": [
+    "CYN_Islet_2_1",
+    "CYN_Islet_4_1",
+    "CYN_Islet_4_2",
+    "CYN_Islet_4_3",
+    "CYN_Islet_4_4",
+    "CYN_Islet_5_1",
+    "CYN_Islet_5_4",
+    "CYN_Islet_6_1",
+    "CYN_Islet_6_3",
+    "CYN_Islet_6_4",
+    "GCG_Islet_1_1",
+    "GCG_Islet_1_3",
+    "GCG_Islet_4_1",
+    "GCG_Islet_4_2",
+    "GCG_Islet_4_3",
+    "GCG_Islet_4_4",
+    "GCG_Islet_5_3",
+    "GCG_Islet_5_4",
+    "GCG_Islet_6_1",
+    "GCG_Islet_7_1",
+    "GCG_Islet_7_4",
+    "GCG_Islet_8_1"
+  ],
+  "matrix_row_order": [
+    "Tdt-SST",
+    "Tdt-GCG",
+    "SST-GCG"
+  ],
+  "channel_order": [
+    "tdTomato",
+    "IF-SST",
+    "IF-GCG"
+  ],
+  "n_raw_csv_files": 466,
+  "n_zplanes_used": 432,
+  "n_zplanes_dropped": 34,
+  "drop_rule": "drop the entire z-plane if any of its three channel blocks contains a NaN",
+  "raw_manifest_sha256": "e60541ea59226479baec4ed89a01c53fe6f8f422b1cb2d4ddac593da376871d4",
+  "cohort_manifest_sha256": "a37c77c3bdf797bac52bb70de364598204a7f1249e4d44b409c3a2f6ceba3f4d",
+  "matrix_shape": [
+    3,
+    22
+  ],
+  "matrix_sha256": "107a9d5236214b55ee6ecd0689d49ae109fe42595f56e2fad9b16817079fc047",
+  "definition": "For each islet, concatenate per-z ROI-mean values channel by channel over retained z-planes, then compute Pearson correlations."
+}

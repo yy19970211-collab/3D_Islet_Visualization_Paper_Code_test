@@ -1,0 +1,8 @@
+﻿check,value,expected,tolerance,pass,note
+max_abs_per_islet_sum_minus_100,1.4210854715202004e-14,0.0,1e-09,True,Each islet's four weighted categories sum to 100%.
+sum_of_medians,88.51317531985381,not constrained,,True,Medians are independent and need not sum to 100; report as 88.51.
+sum_of_means,100.0,100.0,1e-09,True,Means sum to 100% because each islet sums to 100%.
+median_delta_only_plus_both,76.74656261612783,76.74656261612783,1e-09,True,Equals the weighted delta-associated median (76.75).
+median_fac_only_plus_both,28.093434343434346,28.093434343434346,1e-09,True,Equals the weighted FAC-associated median (28.09).
+max_abs_delta_assoc_minus_delta_only_plus_both,1.4210854715202004e-14,0.0,1e-09,True,delta-associated weight = delta-only + both.
+max_abs_fac_assoc_minus_fac_only_plus_both,7.105427357601002e-15,0.0,1e-09,True,FAC-associated weight = FAC-only + both.

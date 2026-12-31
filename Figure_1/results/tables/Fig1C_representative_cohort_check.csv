@@ -1,0 +1,5 @@
+check,representative_value,baseline_40_islet_reference,overlap,interpretation
+Classifiable waves,112,6-76 (median 35.5),outside baseline range,Representative demo recording has more waves than any of the 40 baseline islets (max 76).
+Recurrent initiation regions,6,2-7 (K=6 in 7 islets),within baseline range,K=6 alone does not identify a baseline islet.
+Dominant-region occupancy (%),44.64,"K=6 baseline islets: 27.42, 29.17, 37.58, 47.76, 49.06, 50.00, 70.51",no match,"44.64% does not equal the dominant occupancy of any K=6 baseline islet, supporting an independent representative recording."
+Included in the 40-islet baseline cohort,no,40 islets / 14 mice,not applicable,1B/1C show the demo recording; 1D/1E and S2 use the 40-islet baseline cohort.

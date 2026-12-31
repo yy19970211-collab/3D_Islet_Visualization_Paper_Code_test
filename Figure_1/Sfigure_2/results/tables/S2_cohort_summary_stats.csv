@@ -1,0 +1,25 @@
+metric,value,unit,notes
+n_islets,40,islets,40 panels; 23 Batch 1 + 17 Batch 2
+n_mice,14,mice,Batch 1: 8; Batch 2: 6
+n_batches,2,batches,Batch 1 (GCG arm baseline) and Batch 2 (CYN arm baseline)
+batch1_islets,23,islets,Batch 1
+batch2_islets,17,islets,Batch 2
+n_panels,40,panels,"7 x 6 grid; 40 panels used, 2 slots blank"
+n_site_rows,185,site rows,One row per annotated site per islet
+n_active_sites,180,sites,Sites with firing_frequency > 0
+n_zero_sites,5,sites,Zero-height bars; see S2_zero_frequency_sites.csv
+n_islets_with_zero_sites,5,islets,Five islets show one or more zero-height bars
+n_classifiable_waves_total,1572,waves,Sum across the 40 islets; equals Fig1D/1E classifiable waves
+waves_per_islet_min,6,waves,Minimum
+waves_per_islet_median,35.5,waves,Median
+waves_per_islet_max,76,waves,Maximum
+dominant_frequency_median_percent,50.0,%,Median per-islet dominant-region occupancy; equals Fig1E 50.0%
+dominant_frequency_mean_percent,53.1003,%,Mean per-islet dominant-region occupancy; equals Fig1E 53.10%
+n_islets_dominant_ge_50_percent,21,islets,Islets whose dominant site accounts for >= 50% of waves
+k_active_distribution,2:1; 3:11; 4:8; 5:10; 6:7; 7:3,K:n_islets,Active sites; matches Figure 1D exactly
+k_shown_distribution,2:1; 3:9; 4:8; 5:12; 6:7; 7:2; 8:1,K:n_islets,"Sites displayed in S2, including zero-height bars; differs from 1D for 5 islets"
+sum_frequency_min,1.0,fraction,Must be 1.0 for each islet
+sum_frequency_max,1.0,fraction,Must be 1.0 for each islet
+matches_Fig1D_K_active,yes,text,Active sites per islet equal K_active_sites in 40/40 islets
+matches_Fig1E_observed_pdom,yes,text,Dominant frequency equals observed_pdom in 40/40 islets
+reproducible_from_wave_events,yes,text,Weighted 1/k firing frequencies recomputed from fig1_baseline_wave_events.xlsx in 40/40 islets

@@ -1,0 +1,2 @@
+analysis,n,before_mean,before_median,after_mean,after_median,mean_change_after_minus_before,ci95_low,ci95_high,paired_t,paired_p,cohen_dz,wilcoxon_p,n_increase,n_decrease,n_tie,note
+K_score_k5_mouse_level,10,0.35444722205597196,0.3451310927932931,0.1716723031109274,0.10452897907088135,-0.18277491894504458,-0.37973658492319157,0.01418674703310241,-2.0992185967662773,0.06520090720599307,-0.6638312072364011,0.048828125,2,8,0,Mouse-level sensitivity; mouse inferred from the first index of the islet ID (10 mice; no explicit animal table is archived).

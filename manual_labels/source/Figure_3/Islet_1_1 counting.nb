@@ -1,0 +1,742 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     28774,        734]
+NotebookOptionsPosition[     27395,        702]
+NotebookOutlinePosition[     27814,        719]
+CellTagsIndexPosition[     27771,        716]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[TextData[StyleBox["Counting Function",
+ FontFamily->"Arial",
+ FontWeight->"Normal",
+ FontTracking->"Condensed"]], "Subsubsection",
+ CellChangeTimes->{{3.9440984728317966`*^9, 
+  3.9440985035492134`*^9}},ExpressionUUID->"225484b7-b04b-4e40-9b0a-\
+aa1ec51849a2"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"countf", "[", "set_", "]"}], ":=", "\[IndentingNewLine]", 
+    RowBox[{"Module", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"perset", ",", "gatherset"}], "}"}], ",", 
+      "\[IndentingNewLine]", 
+      RowBox[{
+       RowBox[{"perset", " ", "=", " ", "\[IndentingNewLine]", 
+        RowBox[{"Flatten", "[", 
+         RowBox[{
+          RowBox[{"Table", "[", "\[IndentingNewLine]", 
+           RowBox[{
+            RowBox[{"If", "[", 
+             RowBox[{
+              RowBox[{
+               RowBox[{"Length", "[", 
+                RowBox[{"set", "[", 
+                 RowBox[{"[", "i", "]"}], "]"}], "]"}], "==", "0"}], ",", 
+              "\[IndentingNewLine]", 
+              RowBox[{"{", 
+               RowBox[{"{", 
+                RowBox[{
+                 RowBox[{"set", "[", 
+                  RowBox[{"[", "i", "]"}], "]"}], ",", "1"}], "}"}], "}"}], 
+              ",", "\[IndentingNewLine]", 
+              RowBox[{
+               RowBox[{
+                RowBox[{"{", 
+                 RowBox[{"#", ",", 
+                  RowBox[{"1", "/", 
+                   RowBox[{"Length", "[", 
+                    RowBox[{"set", "[", 
+                    RowBox[{"[", "i", "]"}], "]"}], "]"}]}]}], "}"}], "&"}], "/@", 
+               RowBox[{"set", "[", 
+                RowBox[{"[", "i", "]"}], "]"}]}]}], "\[IndentingNewLine]", 
+             "]"}], "\[IndentingNewLine]", ",", 
+            RowBox[{"{", 
+             RowBox[{"i", ",", 
+              RowBox[{"Length", "[", "set", "]"}]}], "}"}]}], "]"}], ",", 
+          "1"}], "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{"gatherset", " ", "=", " ", 
+        RowBox[{"GatherBy", "[", 
+         RowBox[{"perset", " ", ",", "First"}], "]"}]}], ";", 
+       "\[IndentingNewLine]", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"#", "[", 
+              RowBox[{"[", 
+               RowBox[{"1", ",", "1"}], "]"}], "]"}], "->", 
+             RowBox[{"Total", "[", 
+              RowBox[{"#", "[", 
+               RowBox[{"[", 
+                RowBox[{"All", ",", "2"}], "]"}], "]"}], "]"}]}], ")"}], 
+           "&"}], "/@", "gatherset"}], " ", ",", 
+         RowBox[{"Length", "[", "set", "]"}], ",", "\[IndentingNewLine]", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{
+             RowBox[{"#", "[", 
+              RowBox[{"[", 
+               RowBox[{"1", ",", "1"}], "]"}], "]"}], "->", 
+             RowBox[{"N", "[", 
+              RowBox[{
+               RowBox[{"Total", "[", 
+                RowBox[{"#", "[", 
+                 RowBox[{"[", 
+                  RowBox[{"All", ",", "2"}], "]"}], "]"}], "]"}], "/", 
+               RowBox[{"Length", "[", "set", "]"}]}], "]"}]}], ")"}], "&"}], "/@",
+           "gatherset"}]}], "}"}]}]}], "\[IndentingNewLine]", "]"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"entropy", "[", "set_", "]"}], ":=", 
+   RowBox[{"If", "[", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"Total", "[", "set", "]"}], "==", "1."}], ",", 
+     RowBox[{"N", "[", 
+      RowBox[{"Total", "[", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"-", "#"}], "*", 
+           RowBox[{"Log", "[", "#", "]"}]}], ")"}], "&"}], "/@", "set"}], 
+       "]"}], "]"}], ",", "\"\<Wrong\>\""}], "]"}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.9440980250066347`*^9, 3.9440980502692547`*^9}, {
+  3.944098086247861*^9, 3.944098236601824*^9}, {3.9440982827940755`*^9, 
+  3.944098300523426*^9}, {3.944098364973118*^9, 3.9440983812663236`*^9}, {
+  3.9440985892917604`*^9, 3.9440986174444838`*^9}, {3.9441105570309424`*^9, 
+  3.944110613176111*^9}, {3.9441106836818776`*^9, 3.944110705766246*^9}},
+ Background->RGBColor[0.94, 0.91, 0.88],
+ CellLabel->
+  "In[1066]:=",ExpressionUUID->"2b6025e9-d143-4ce3-8e3a-4df069dd73c6"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[TextData[StyleBox["Islet_1_1",
+ FontFamily->"Arial",
+ FontWeight->"Normal",
+ FontTracking->"Condensed"]], "Subsubsection",
+ CellChangeTimes->{{3.9440984728317966`*^9, 3.9440985035492134`*^9}, {
+  3.9989830110328574`*^9, 
+  3.9989830132350464`*^9}},ExpressionUUID->"9abb11ed-ccb7-4ccc-8e19-\
+d373ae4b4b0c"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"islet1110G", " ", "=", 
+    RowBox[{"{", 
+     RowBox[{
+     "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", 
+      "1", ",", "1", ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", "1", ",", "1", ",", "1", ",", "1",
+       ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", 
+      ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", 
+      ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", "1", ",", "1", ",", "1", ",", "1",
+       ",", "1", ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", "1", ",", "1", ",", "1", ",", "1",
+       ",", "1", ",", "1", ",", "1", ",", "1", ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", "1", ",", "1", ",", "1", ",", "1",
+       ",", "1", ",", "1", ",", "1", ",", "1", ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", "1", ",", "1", ",", "1", ",", "1",
+       ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", 
+      ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "3", 
+      ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", ",", "1", 
+      ",", "1", ",", "3", ",", "3", ",", "1", ",", "3", ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "2"}], "}"}], ",", "1", ",", "1", ",", "1"}], 
+     "}"}]}], ";"}], " "}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"islet11abla", " ", "=", 
+    RowBox[{"{", 
+     RowBox[{
+     "2", ",", "2", ",", "2", ",", "2", ",", "4", ",", "4", ",", "4", ",", 
+      "4", ",", 
+      RowBox[{"{", 
+       RowBox[{"3", ",", "4"}], "}"}], ",", "4", ",", "4", ",", "2", ",", "4",
+       ",", "4", ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", 
+      ",", "5", ",", "5", ",", "5", ",", "5", ",", "2", ",", "4", ",", "4", 
+      ",", "4", ",", "4", ",", "4", ",", "4", ",", "2", ",", 
+      RowBox[{"{", 
+       RowBox[{"2", ",", "3"}], "}"}], ",", "2", ",", "5", ",", "5", ",", "2",
+       ",", "2", ",", "2", ",", "2", ",", "4", ",", "2", ",", "3", ",", "6", 
+      ",", "6", ",", "6", ",", "2", ",", "2", ",", "2", ",", "2", ",", "5", 
+      ",", "2", ",", "2", ",", "5", ",", "6", ",", "5", ",", "5", ",", "5", 
+      ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", 
+      ",", "2", ",", "4", ",", "4", ",", "4", ",", "4", ",", "6", ",", "5", 
+      ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", ",", "2", ",", "6", 
+      ",", "6", ",", "2", ",", "5", ",", "5", ",", "2", ",", "2", ",", "2", 
+      ",", "5", ",", "5", ",", "5", ",", "2", ",", "2", ",", "2", ",", "2", 
+      ",", "2"}], "}"}]}], ";"}], 
+  "\[IndentingNewLine]"}], "\[IndentingNewLine]", 
+ RowBox[{"countf", "[", "islet1110G", "]"}], "\[IndentingNewLine]", 
+ RowBox[{"countf", "[", "islet11abla", " ", "]"}], "\[IndentingNewLine]", 
+ RowBox[{"entropy", "[", 
+  RowBox[{
+   RowBox[{"countf", "[", "islet1110G", "]"}], "[", 
+   RowBox[{"[", 
+    RowBox[{"3", ",", "All", ",", "2"}], "]"}], "]"}], 
+  "]"}], "\[IndentingNewLine]", 
+ RowBox[{"entropy", "[", 
+  RowBox[{
+   RowBox[{"countf", "[", "islet11abla", "]"}], "[", 
+   RowBox[{"[", 
+    RowBox[{"3", ",", "All", ",", "2"}], "]"}], "]"}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9440966185172386`*^9, 3.944096625949171*^9}, {
+   3.94409678283142*^9, 3.9440971996884184`*^9}, {3.944097297206418*^9, 
+   3.9440976602154818`*^9}, {3.9440977775846877`*^9, 
+   3.9440977823176613`*^9}, {3.944098022343655*^9, 3.9440980225896807`*^9}, {
+   3.944098449228589*^9, 3.9440984512776065`*^9}, 3.944098510436006*^9, {
+   3.9440985416542*^9, 3.9440985463675313`*^9}, {3.9441105200724926`*^9, 
+   3.9441105355356746`*^9}, {3.9441106168031616`*^9, 3.944110617303652*^9}, {
+   3.94411072785362*^9, 3.9441107352963543`*^9}, 4.0015804452042217`*^9},
+ Background->RGBColor[1, 0.925, 0.925],
+ CellLabel->"In[49]:=",ExpressionUUID->"dfc6d39a-c103-46e0-855c-b7847d77235e"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"1", "\[Rule]", "90"}], ",", 
+     RowBox[{"2", "\[Rule]", "7"}], ",", 
+     RowBox[{"3", "\[Rule]", "4"}]}], "}"}], ",", "101", ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"1", "\[Rule]", "0.8910891089108911`"}], ",", 
+     RowBox[{"2", "\[Rule]", "0.06930693069306931`"}], ",", 
+     RowBox[{"3", "\[Rule]", "0.039603960396039604`"}]}], "}"}]}], 
+  "}"}]], "Output",
+ CellChangeTimes->{3.998983016100528*^9, 4.001580447077423*^9},
+ CellLabel->"Out[51]=",ExpressionUUID->"5007ce08-0112-44a1-9a68-ecaa846ed1d8"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"2", "\[Rule]", 
+      FractionBox["97", "2"]}], ",", 
+     RowBox[{"4", "\[Rule]", 
+      FractionBox["39", "2"]}], ",", 
+     RowBox[{"3", "\[Rule]", "2"}], ",", 
+     RowBox[{"5", "\[Rule]", "17"}], ",", 
+     RowBox[{"6", "\[Rule]", "7"}]}], "}"}], ",", "94", ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"2", "\[Rule]", "0.5159574468085106`"}], ",", 
+     RowBox[{"4", "\[Rule]", "0.2074468085106383`"}], ",", 
+     RowBox[{"3", "\[Rule]", "0.02127659574468085`"}], ",", 
+     RowBox[{"5", "\[Rule]", "0.18085106382978725`"}], ",", 
+     RowBox[{"6", "\[Rule]", "0.07446808510638298`"}]}], "}"}]}], 
+  "}"}]], "Output",
+ CellChangeTimes->{3.998983016100528*^9, 4.001580447114694*^9},
+ CellLabel->"Out[52]=",ExpressionUUID->"6a78faf1-ea6d-442a-9810-71c65ed27614"],
+
+Cell[BoxData["0.415621320627491`"], "Output",
+ CellChangeTimes->{3.998983016100528*^9, 4.0015804471426954`*^9},
+ CellLabel->"Out[53]=",ExpressionUUID->"43d3e16a-9601-4e0b-9e26-2fef6fc7d76f"],
+
+Cell[BoxData["1.252324372351614`"], "Output",
+ CellChangeTimes->{3.998983016100528*^9, 4.001580447169701*^9},
+ CellLabel->"Out[54]=",ExpressionUUID->"66f141f6-1a23-45b0-ab32-fe29bf4bd328"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"laserrlt", " ", "=", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "0.873786", ",", "0.0776699", ",", "0.0485437", ",", "0", ",", "0", ",",
+        "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+      "0", ",", "0.516129", ",", "0", ",", "0.215054", ",", "0.204301", ",", 
+       RowBox[{"0.0215054", "+", "0.0215054"}]}], "}"}]}], "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"BarChart", "[", 
+  RowBox[{
+   RowBox[{"Transpose", "[", "laserrlt", "]"}], ",", 
+   RowBox[{"PlotRange", "->", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1"}], "}"}]}], ",", 
+   RowBox[{"AspectRatio", "->", 
+    RowBox[{"1", "/", "1"}]}], ",", 
+   RowBox[{"ChartStyle", "->", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"ColorData", "[", "\"\<ThermometerColors\>\"", "]"}], "[", 
+       "0.1", "]"}], ",", 
+      RowBox[{
+       RowBox[{"ColorData", "[", "\"\<ThermometerColors\>\"", "]"}], "[", 
+       "0.9", "]"}]}], "}"}]}], ",", 
+   RowBox[{"BarSpacing", "->", "None"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.998983267066685*^9, 3.9989834634907436`*^9}, {
+  3.9989836396636305`*^9, 3.9989836653150716`*^9}, {3.998983710589655*^9, 
+  3.998983714584568*^9}, {3.998983747126839*^9, 3.998983749674749*^9}},
+ CellLabel->
+  "In[1095]:=",ExpressionUUID->"17296bf3-2a4c-443f-b37e-46a6f300e0eb"],
+
+Cell[BoxData[
+ GraphicsBox[{
+   {Opacity[0], 
+    PointBox[{{0.33999999999999997`, 0.}, {13.6, 0.}}]}, {{}, {{{}, {{}, {
+        {RGBColor[0.2695108, 0.336207, 0.8973772], EdgeForm[{Opacity[0.616], 
+         Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{0.6, 0.}, {1.6, 0.873786}, "RoundingRadius" -> 
+                0]},
+              
+              ImageSizeCache->{{23.112278231670523`, 
+               48.46193815710255}, {-133.74898080554937`, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.873786]& ,
+            TagBoxNote->"0.873786"],
+           StyleBox["0.873786`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.873786, {}], "Tooltip"]& ]}, 
+        {RGBColor[0.6970405, 0.2628182999999999, 0.280632], EdgeForm[{Opacity[
+         0.616], Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               RectangleBox[{1.6, 0.}, {2.6, 0.}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{47.96193815710255, 73.31159808253457}, {
+               172.1640625, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0]& ,
+            TagBoxNote->"0"],
+           StyleBox["0", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0, {}], "Tooltip"]& ]}}}, {}, {}}, {{}, {{}, {
+        {RGBColor[0.2695108, 0.336207, 0.8973772], EdgeForm[{Opacity[0.616], 
+         Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{2.8000000000000003`, 0.}, {3.8000000000000003`, 
+                0.0776699}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{77.78153006762098, 103.131189993053}, {
+               144.97178031392963`, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.0776699]& ,
+            TagBoxNote->"0.0776699"],
+           StyleBox["0.0776699`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.0776699, {}], "Tooltip"]& ]}, 
+        {RGBColor[0.6970405, 0.2628182999999999, 0.280632], EdgeForm[{Opacity[
+         0.616], Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{3.8000000000000003`, 0.}, {4.800000000000001, 
+                0.516129}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{102.631189993053, 
+               127.98084991848503`}, {-8.533033960975445, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.516129]& ,
+            TagBoxNote->"0.516129"],
+           StyleBox["0.516129`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.516129, {}], "Tooltip"]& ]}}}, {}, {}}, {{}, {{}, {
+        {RGBColor[0.2695108, 0.336207, 0.8973772], EdgeForm[{Opacity[0.616], 
+         Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{5.000000000000001, 0.}, {6.000000000000001, 
+                0.0485437}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{132.45078190357145`, 157.8004418290035}, {
+               155.16888175744793`, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.0485437]& ,
+            TagBoxNote->"0.0485437"],
+           StyleBox["0.0485437`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.0485437, {}], "Tooltip"]& ]}, 
+        {RGBColor[0.6970405, 0.2628182999999999, 0.280632], EdgeForm[{Opacity[
+         0.616], Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{6.000000000000001, 0.}, {7.000000000000001, 0.}, 
+                "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{157.3004418290035, 182.6501017544355}, {
+               172.1640625, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0]& ,
+            TagBoxNote->"0"],
+           StyleBox["0", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0, {}], "Tooltip"]& ]}}}, {}, {}}, {{}, {{}, {
+        {RGBColor[0.2695108, 0.336207, 0.8973772], EdgeForm[{Opacity[0.616], 
+         Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{7.200000000000001, 0.}, {8.200000000000001, 0.}, 
+                "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{187.12003373952192`, 212.46969366495392`}, {
+               172.1640625, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0]& ,
+            TagBoxNote->"0"],
+           StyleBox["0", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0, {}], "Tooltip"]& ]}, 
+        {RGBColor[0.6970405, 0.2628182999999999, 0.280632], EdgeForm[{Opacity[
+         0.616], Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{8.200000000000001, 0.}, {9.200000000000001, 
+                0.215054}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{211.96969366495392`, 237.31935359038596`}, {
+               96.87351811609865, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.215054]& ,
+            TagBoxNote->"0.215054"],
+           StyleBox["0.215054`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.215054, {}], "Tooltip"]& ]}}}, {}, {}}, {{}, {{}, {
+        {RGBColor[0.2695108, 0.336207, 0.8973772], EdgeForm[{Opacity[0.616], 
+         Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               RectangleBox[{9.4, 0.}, {10.4, 0.}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{241.78928557547235`, 267.1389455009044}, {
+               172.1640625, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0]& ,
+            TagBoxNote->"0"],
+           StyleBox["0", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0, {}], "Tooltip"]& ]}, 
+        {RGBColor[0.6970405, 0.2628182999999999, 0.280632], EdgeForm[{Opacity[
+         0.616], Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{10.4, 0.}, {11.4, 0.204301}, "RoundingRadius" -> 
+                0]},
+              
+              ImageSizeCache->{{266.6389455009044, 291.98860542633645`}, {
+               100.6381503654876, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.204301]& ,
+            TagBoxNote->"0.204301"],
+           StyleBox["0.204301`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.204301, {}], "Tooltip"]& ]}}}, {}, {}}, {{}, {{}, {
+        {RGBColor[0.2695108, 0.336207, 0.8973772], EdgeForm[{Opacity[0.616], 
+         Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               RectangleBox[{11.6, 0.}, {12.6, 0.}, "RoundingRadius" -> 0]},
+              
+              ImageSizeCache->{{296.4585374114228, 321.80819733685485`}, {
+               172.1640625, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0]& ,
+            TagBoxNote->"0"],
+           StyleBox["0", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0, {}], "Tooltip"]& ]}, 
+        {RGBColor[0.6970405, 0.2628182999999999, 0.280632], EdgeForm[{Opacity[
+         0.616], Thickness[Small]}], 
+         TagBox[
+          TooltipBox[
+           TagBox[
+            TagBox[
+             DynamicBox[{
+               FEPrivate`If[
+                CurrentValue["MouseOver"], 
+                EdgeForm[{
+                  GrayLevel[0.5], 
+                  AbsoluteThickness[1.5], 
+                  Opacity[0.66]}], {}, {}], 
+               
+               RectangleBox[{12.6, 0.}, {13.6, 0.0430108}, "RoundingRadius" -> 
+                0]},
+              
+              ImageSizeCache->{{321.30819733685485`, 346.6578572622869}, {
+               157.10595362321973`, 172.6640625}}],
+             "DelayedMouseEffectStyle"],
+            StatusArea[#, 0.0430108]& ,
+            TagBoxNote->"0.0430108"],
+           StyleBox["0.0430108`", {}, StripOnInput -> False]],
+          Annotation[#, 
+           Style[0.0430108, {}], 
+           "Tooltip"]& ]}}}, {}, {}}}, {}, {}}, {}, {}, {}, {}, 
+   StyleBox[{
+     {Thickness[Tiny], LineBox[{{0.33999999999999997`, 0.}, {13.8652, 0.}}], 
+      StyleBox[{}, "GraphicsLabel",
+       StripOnInput->False]}, 
+     StyleBox[{
+       {Thickness[Tiny], 
+        LineBox[{{0.6, 0.}, 
+          Offset[{-1.102182119232618*^-15, -6.}, {0.6, 0.}]}], 
+        LineBox[{{13.6, 0.}, 
+          Offset[{-1.102182119232618*^-15, -6.}, {13.6, 
+           0.}]}], {{}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, \
+{}, {}, {}, {}, {
+          LineBox[{{2.6, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {2.6, 0.}]}], 
+          LineBox[{{2.8000000000000003`, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {2.8000000000000003`, 
+             0.}]}], 
+          LineBox[{{4.800000000000001, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {4.800000000000001, 0.}]}],
+           LineBox[{{5.000000000000001, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {5.000000000000001, 0.}]}],
+           LineBox[{{7.000000000000001, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {7.000000000000001, 0.}]}],
+           LineBox[{{7.200000000000001, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {7.200000000000001, 0.}]}],
+           LineBox[{{9.200000000000001, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {9.200000000000001, 0.}]}],
+           LineBox[{{9.4, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {9.4, 0.}]}], 
+          LineBox[{{11.4, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {11.4, 0.}]}], 
+          LineBox[{{11.6, 0.}, 
+            Offset[{-1.102182119232618*^-15, -6.}, {11.6, 0.}]}]}}}, 
+       StyleBox[{}, "GraphicsLabel",
+        StripOnInput->False]}, "GraphicsTicks",
+      StripOnInput->False]}, "GraphicsAxes",
+    StripOnInput->False,
+    Antialiasing->False]},
+  AspectRatio->1,
+  Axes->{False, True},
+  AxesLabel->{None, None},
+  AxesOrigin->{0.33999999999999997`, 0.},
+  CoordinatesToolOptions:>{"DisplayFunction" -> ({
+      Identity[
+       Part[#, 1]], 
+      Identity[
+       Part[#, 2]]}& ), "CopiedValueFunction" -> ({
+      Identity[
+       Part[#, 1]], 
+      Identity[
+       Part[#, 2]]}& )},
+  DisplayFunction->Identity,
+  FrameLabel->{{None, None}, {None, None}},
+  FrameTicks->{{Automatic, Automatic}, {Automatic, Automatic}},
+  GridLines->{None, None},
+  GridLinesStyle->Directive[
+    GrayLevel[0.5, 0.4]],
+  PlotRange->{{All, All}, {0, 1}},
+  PlotRangePadding->{{
+     Scaled[0.02], 
+     Scaled[0.02]}, {0, 0}},
+  Ticks->{None, Automatic}]], "Output",
+ CellChangeTimes->{
+  3.9989832929373045`*^9, {3.9989833901286173`*^9, 3.998983430452324*^9}, 
+   3.998983463804638*^9, {3.9989836532661657`*^9, 3.9989836657185802`*^9}, 
+   3.998983715163272*^9, 3.998983750498336*^9},
+ CellLabel->
+  "Out[1096]=",ExpressionUUID->"ca21a170-fc5d-466f-b6b7-3f0ea4e6117f"]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{821.25, 852},
+WindowMargins->{{Automatic, 656.25}, {Automatic, 48}},
+FrontEndVersion->"13.3 for Microsoft Windows (64-bit) (2023\:5e747\:670824\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"21492949-230c-41ef-9af9-86f1b4c98054"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 265, 6, 43, "Subsubsection",ExpressionUUID->"225484b7-b04b-4e40-9b0a-aa1ec51849a2"],
+Cell[848, 30, 3996, 102, 456, "Input",ExpressionUUID->"2b6025e9-d143-4ce3-8e3a-4df069dd73c6"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4881, 137, 310, 7, 43, "Subsubsection",ExpressionUUID->"9abb11ed-ccb7-4ccc-8e19-d373ae4b4b0c"],
+Cell[CellGroupData[{
+Cell[5216, 148, 4530, 93, 323, "Input",ExpressionUUID->"dfc6d39a-c103-46e0-855c-b7847d77235e"],
+Cell[9749, 243, 599, 15, 32, "Output",ExpressionUUID->"5007ce08-0112-44a1-9a68-ecaa846ed1d8"],
+Cell[10351, 260, 854, 21, 76, "Output",ExpressionUUID->"6a78faf1-ea6d-442a-9810-71c65ed27614"],
+Cell[11208, 283, 190, 2, 32, "Output",ExpressionUUID->"43d3e16a-9601-4e0b-9e26-2fef6fc7d76f"],
+Cell[11401, 287, 188, 2, 32, "Output",ExpressionUUID->"66f141f6-1a23-45b0-ab32-fe29bf4bd328"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[11626, 294, 1368, 36, 152, "Input",ExpressionUUID->"17296bf3-2a4c-443f-b37e-46a6f300e0eb"],
+Cell[12997, 332, 14370, 366, 378, "Output",ExpressionUUID->"ca21a170-fc5d-466f-b6b7-3f0ea4e6117f"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+

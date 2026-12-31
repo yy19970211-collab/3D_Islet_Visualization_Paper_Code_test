@@ -1,0 +1,2 @@
+analysis,n,before_mean,before_median,after_mean,after_median,mean_change_after_minus_before,ci95_low,ci95_high,paired_t,paired_p,cohen_dz,wilcoxon_p,n_increase,n_decrease,n_tie,two_sided_sign_test_p,note
+targeted_delta_associated_site,18,0.5086006253292021,0.469191384180791,0.045333307074702005,0.0,-0.4632673182545002,-0.5852742936693998,-0.3412603428396006,-8.01108790239748,3.5817293183458164e-07,-1.8882315268222574,7.62939453125e-06,0,18,0,7.62939453125e-06,Primary set: all 18 islets in the 18-islet pre-screening cohort.

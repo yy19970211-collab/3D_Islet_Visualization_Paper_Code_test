@@ -1,0 +1,2 @@
+panel,drug,n_islets,expected_n_islets,n_sites,n_islets_sum_10G_not_1,n_islets_sum_drug_not_1,max_abs_sum_error_10G,max_abs_sum_error_drug,max_abs_delta_occupancy_mismatch,n_label_mismatch,status
+S10,CYN,16,16,84,0,0,1.1102230246251565e-16,2.220446049250313e-16,1.1102230246251565e-16,0,PASS

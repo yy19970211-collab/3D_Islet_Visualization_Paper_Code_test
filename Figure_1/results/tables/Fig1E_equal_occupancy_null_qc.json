@@ -1,0 +1,124 @@
+{
+  "script": "Figure_1/code/recompute_fig1_null.py",
+  "purpose": "Regenerate the Figure 1E equal-occupancy null columns from the baseline wave events; observed columns are recomputed from the same events.",
+  "configuration": {
+    "seed": 20270211,
+    "B": 50000,
+    "rng": "numpy.random.default_rng (PCG64)",
+    "rng_streams": "numpy.random.SeedSequence(seed).spawn(n_islets); one independent child stream per islet, assigned in baseline-event islet order",
+    "wave_order": "fig1_baseline_wave_events.xlsx rows with round_r == 0, in file order",
+    "sampling": "for each classifiable wave with m origins, sample m distinct active regions uniformly without replacement from the islet's K_active_sites (weight 1/m per origin; regions reusable across waves); per draw, dominant occupancy = max site weight / n",
+    "draw_algorithm": "for a wave with m < K: U = rng.random((B, K)); selected sites = np.argpartition(U, m-1, axis=1)[:, :m] (m smallest uniforms), an exact uniform m-subset without replacement; weights accumulated as integer multiples of 1/L where L=lcm(m values)=6; when m == K all K sites are selected without consuming the stream",
+    "weight_scale_L": 6,
+    "quantile_method": "linear",
+    "quantile_levels": [
+      0.025,
+      0.975
+    ],
+    "null_lo_hi_definition": "2.5th and 97.5th percentiles of the B draw-wise dominant occupancies",
+    "p_formula": "(#{null_draw >= observed} + 1) / (B + 1)"
+  },
+  "seed_verification": {
+    "seed_recorded_in_qc": 20270211,
+    "seed_appears_in_null_csv": false,
+    "note": "The 40-row null CSV schema has no seed column; the seed is recorded in this QC JSON and in the generator constants."
+  },
+  "inputs": {
+    "baseline_wave_events": {
+      "path": "manual_labels\\derived\\fig1_baseline_wave_events.xlsx",
+      "sha256": "06bc8d67dde58eb68bc7121494a0dee916cc00b885fda65b90e94f3f55f0a1a3",
+      "rows": 1582,
+      "classifiable_rows": 1572
+    }
+  },
+  "outputs": {
+    "null_table": {
+      "path": "results\\tables\\Fig1E_equal_occupancy_null.csv",
+      "sha256": "5d1f4cef91771b3172d526061db40aa552e8975106063b9d92b929211500b7c7",
+      "bytes": 6041,
+      "rows": 40
+    },
+    "derived": {
+      "per_islet": {
+        "path": "results\\tables\\Fig1E_dominant_occupancy_per_islet.csv",
+        "rows": 40,
+        "sha256": "3f53efa04e971feef77efed8314d6b32e97f1669f8518e34e9a8bc55728ff7f2"
+      },
+      "boxwhisker": {
+        "path": "results\\tables\\Fig1E_dominant_occupancy_boxwhisker_data.csv",
+        "rows": 40,
+        "sha256": "5eed899f08c7a82f142f458b245edc73bcc146c9c09ae3f9acad0a855a8bd7c2"
+      }
+    }
+  },
+  "columns_generated": [
+    "null_mean",
+    "null_lo",
+    "null_hi",
+    "delta_obs_null",
+    "p_one_sided"
+  ],
+  "observed_columns": {
+    "source": "recomputed from fig1_baseline_wave_events.xlsx (round_r == 0; 1/k weighting)",
+    "columns": [
+      "N_waves",
+      "K_active_sites",
+      "observed_pdom",
+      "multi_wave_fraction"
+    ],
+    "N_waves_sum": 1572,
+    "K_active_sites_sum": 180
+  },
+  "summary": {
+    "n_islets": 40,
+    "null_mean_percent": 33.04028212745329,
+    "null_median_percent": 30.534165540540542,
+    "observed_mean_percent": 53.100322007200205,
+    "observed_median_percent": 50.0,
+    "mean_paired_difference_pp": 20.060039879746903,
+    "median_paired_difference_pp": 19.4139149659864,
+    "mean_difference_95ci_low_pp": 16.00289021494401,
+    "mean_difference_95ci_high_pp": 24.117189544549795,
+    "cohen_dz": 1.581285514460001,
+    "paired_t": 10.00092771344945,
+    "paired_df": 39,
+    "paired_t_p": 2.5522294791157252e-12,
+    "wilcoxon_exact_statistic": 4.0,
+    "wilcoxon_exact_p": 1.2732925824820995e-11,
+    "wilcoxon_approx_p": 4.837920964361382e-08,
+    "sign_test_statistic": 39,
+    "sign_test_p": 7.457856554538012e-11,
+    "n_observed_gt_null": 39,
+    "n_observed_lt_null": 1,
+    "exceptions": [
+      "Batch 1 M1-I4"
+    ],
+    "n_islets_mc_p_lt_0_05": 29,
+    "n_islets_mc_p_lt_0_01": 25,
+    "boxwhisker_null_median_percent": 30.535,
+    "boxwhisker_observed_median_percent": 50.0,
+    "m1_i3_null_mean_percent": 22.76752727272727,
+    "m1_i3_p_one_sided": 3.999920001599968e-05,
+    "cohorts": {
+      "Batch 1": {
+        "n_islets": 23,
+        "null_mean_percent": 34.51733274786427,
+        "null_median_percent": 32.93376923076924,
+        "observed_mean_percent": 49.30022098332115,
+        "observed_median_percent": 47.82608695652174
+      },
+      "Batch 2": {
+        "n_islets": 17,
+        "null_mean_percent": 31.041919523367838,
+        "null_median_percent": 30.435083333333335,
+        "observed_mean_percent": 58.241635157154214,
+        "observed_median_percent": 56.79824561403508
+      }
+    }
+  },
+  "notes": [
+    "The null table, per-islet plotting table and box-whisker plotting table are regenerated from the same events and seed.",
+    "Per-islet streams are assigned in baseline-event islet order; changing that order changes the random streams.",
+    "numpy.quantile uses method='linear'; one-sided p = (#null >= observed + 1) / (B + 1)."
+  ]
+}

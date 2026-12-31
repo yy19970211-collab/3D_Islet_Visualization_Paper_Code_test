@@ -1,0 +1,19 @@
+==== Islet_1_1 ====
+raw dir: C:\Users\User\Desktop\Paper I - delta cells cluster as islet wave origin\Final_Integration\Submitting_version_1216_Start_from_Raw_Time_Series\raw_data\ablation\DTG_ablation_Interagted\Islet_1_1
+out dir: C:\Users\User\Desktop\Paper I - delta cells cluster as islet wave origin\Final_Integration\Submitting_version_1216_Start_from_Raw_Time_Series\rerun_WIs_smoke\ablation\Islet_1_1
+==== Islet_1_1 ====  notebook executed; imgg {2057, 6513}
+  segfeature: nOsc10G1=100  nOsc10Gabla=69  slow10G1={}  slow10Gabla={}
+  wrote average_trace.mat
+  wrote average_period.mat
+  wrote average_spectrum.mat
+  wrote FRC_posi.mat
+  wrote FRC_Delta_Stat.mat
+  wrote FR_Cell_Parameter.mat
+  wrote Polar Coordinates.mat
+  wrote testmean.mat
+  wrote 10G_1_round_rlt.mat
+  wrote 10G_abla_rlt.mat
+  wrote 10G_1_round_all_ori.mat
+  wrote 10G_abla_all_ori.mat
+  nFRC=61 nOsc10G=100 nOscabla=69 nWaveClus10G=633 nWaveClusabla=1104  ALL DONE Islet_1_1
+OUTPUT CHECK PASSED Islet_1_1 files=12

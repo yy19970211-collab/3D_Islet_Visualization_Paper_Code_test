@@ -1,0 +1,3 @@
+condition,n_events_total,n_classifiable,n_round,n_multi_origin,multi_origin_fraction,n_sites_with_origin,delta_associated_share,site_1_count,site_2_count,site_3_count,site_4_count,site_5_count,site_6_count
+10G,58,55,3,26,0.4727272727272727,6,0.603030303030303,2.0,20.666666666666664,12.500000000000002,1.0,4.5,14.333333333333334
+10G+GCG,61,60,1,55,0.9166666666666666,3,0.975,0.0,30.5,28.0,0.0,0.0,1.5

@@ -1,0 +1,12 @@
+metric,numerator,denominator,fraction,note
+pre_waves_total,788.0,788,1.0,All manually scored pre-ablation waves (18 islets).
+post_waves_total,616.0,616,1.0,All manually scored post-ablation waves (18 islets).
+post_target_weight,20.5,616,0.033279220779220776,Sum of 1/n target weights in post waves (equals target_after * n_after summed).
+post_waves_with_any_target_origin,24.0,616,0.03896103896103896,Post waves whose origin set contains at least one targeted site.
+post_waves_sole_target,17.0,616,0.027597402597402596,Post waves whose origin set consists only of targeted site(s).
+post_existing_nontarget_weight,445.0,616,0.7224025974025974,Weight from pre-existing non-target sites (after ablation).
+post_new_site_weight,150.5,616,0.24431818181818182,Weight from sites not observed before ablation (newly emerged WIS).
+post_new_site_weight_excluding_Islet_3_1,83.5,549,0.15209471766848817,Islet_3_1 had no pre-existing non-target site; all its post waves are new-site waves.
+post_new_site_weight_competitor15,78.5,514,0.15272373540856032,New-site share restricted to the 15 islets included in the 3D competitor test.
+post_ablation_dominant_preexisting,17.0,17,1.0,Post-ablation dominant origin already detectable at baseline (17/17 eligible).
+post_ablation_dominant_target,0.0,17,0.0,Post-ablation dominant origin is a targeted site (0/17 eligible).

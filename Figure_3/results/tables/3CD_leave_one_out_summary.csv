@@ -1,0 +1,3 @@
+analysis,n_islets,min_paired_p,max_paired_p,all_p_below_0_05
+targeted_delta_associated_site,18,2.92460062334593e-07,1.2808450486848035e-06,True
+strongest_preexisting_nontarget_competitor,15,0.0006077279589792255,0.0046882155266362475,True

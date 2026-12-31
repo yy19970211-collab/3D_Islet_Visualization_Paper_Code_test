@@ -1,0 +1,2 @@
+panel,content,input_files,n_recordings,inferential_test,figure_file
+S6B,Normalised calcium traces of the targeted delta cell and two beta cells before and after ablation (first 1800 frames; stacked with +0/+1/+2 baseline offsets).,Sfigure_6/data/S5/data/calcium dynamics/Results_before.csv; Results_after.csv,1,None (representative validation recording; descriptive summary only),Sfigure_6/results/panels/FigS6B/FigS6B.pdf

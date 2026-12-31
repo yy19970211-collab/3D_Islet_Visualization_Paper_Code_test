@@ -1,0 +1,11 @@
+# Exact Python environment used for the 2026-12-31 statistical rerun.
+# Platform: Windows, CPython 3.12.10 (64-bit).
+# Install the looser bounds in requirements.txt for normal use, or these exact
+# versions for exact reproduction of that environment.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+Pillow==13.0.0
+pypdf==7.3.1
